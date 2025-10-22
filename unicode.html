@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: whitesmoke;
+        }
+        .unicode{
+            background-color: white;
+            width: 300px;
+            margin-left: 500px;
+            margin-top:170px;
+            color: orange;
+            box-shadow: 0px 0px 10px 0px orange;
+        }
+        #uniBas{
+            padding-left: 40px;
+        }
+#harfGir{
+    padding-left: 2px;
+    padding-top: 1px;
+}
+#deger{
+    padding-bottom: 20px;
+   padding-top:4px;
+   padding-left: 3px;
+}
+#sonuc{ 
+  padding-bottom: 50px;
+  padding-left: 140px;
+}
+#girilen{
+    border:2px solid orange;
+
+ margin-left:5px;
+
+}
+    </style>
+</head>
+<body>
+    <div class="unicode">
+        <h3 id="uniBas">Unicode Character Finder</h3>
+        <br>
+        <br>
+        <p id="harfGir">Write a Character and see the Unicode value:</p>
+        <input type="text" placeholder="Enter the Character" maxlength="1" id="girilen">
+        <br>
+        <br>
+
+       
+        <div class="sonucKutusu">
+            <p id="deger">Unicode Value:</p>
+             
+            <div id="sonuc"><p>-</p></div>
+        </div>
+       
+
+    </div>
+    <script>
+        const result=document.getElementById('sonuc');
+        const input=document.getElementById('girilen');
+         input.addEventListener('input' , function() {
+            const char=this.value;
+            if(char.length>0){
+            const unicode=char.charCodeAt(0);
+            result.textContent=unicode;
+            } else{ result.textContent='-';}
+             });
+    </script>
+</body>
+</html>

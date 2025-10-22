@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        
+body{ background-color: rgb(233, 174, 184);}
+
+.sayac{
+    box-shadow: 0px 0px 10px 0px white;
+    background-color: rgb(242, 207, 235);
+    width:300px;
+    height: 200px;
+    margin:200px 200px 290px 450px;
+
+}
+ #title{ 
+    margin-left:75px  ;
+    color:white;
+
+}
+#incBt{
+    margin: 50px 10px 30px 115px;
+    border:2px solid white;
+color:black;
+background-color: white;
+}
+#counter{
+    color:rgb(233, 155, 225);
+    margin-left:145px;
+}
+#decBt{
+    border:2px solid white;
+color:black;
+background-color: white;
+
+}
+#zero{
+    color:black;
+ margin-left: 120px;
+  border:2px solid white;
+  background-color: white;
+        
+}
+#decBt:hover{
+    border-color:rgb(237, 112, 133) ;
+    background-color:rgb(237, 112, 133);
+}
+#incBt:hover{
+    border-color:rgb(237, 112, 133) ;
+    background-color:rgb(237, 112, 133);
+}
+#zero:hover{
+    border-color:rgb(237, 112, 133) ;
+    background-color:rgb(237, 112, 133);
+}
+    </style>
+</head>
+<body>
+    <div class="sayac">
+        <p id="title"><b>Counter Application</b></p>
+        <p id="counter">0</p>
+        <button id="incBt">+</button> <button id="decBt">-</button> <br>
+         <button id="zero">Reset</button>
+    </div>
+  
+    
+
+
+    <script>
+        const incBt=document.getElementById('incBt');
+        const decBt=document.getElementById('decBt');
+        const counter=document.getElementById('counter')
+        const reset=document.getElementById('zero');
+        var value=0;
+        incBt.addEventListener('click' , function(){
+            value++;
+            counter.textContent=value;
+
+        });
+        decBt.addEventListener('click', function(){
+            if(value>0) value--;
+            counter.textContent=value;
+        });
+        zero.addEventListener('click', function(){
+            value=0;
+        counter.textContent=value;
+        });
+    </script>
+</body>
+</html>
